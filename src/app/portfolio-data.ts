@@ -49,23 +49,13 @@ export type Project = {
   image?: string;
 };
 
-// Order is the statement: the first block is the work of October and November 2026, the
-// second block is earlier work that still stands. Numbers come from each repository's README
-// and from nuget.org as of 2026-12-02; update them there first, then here.
+// Order is the statement. "Newest work" leads with what is published and usable today, then
+// what is still in development; "Earlier work" leads with the full-stack .NET references.
+// When a new project ships, add it at the top and move the oldest "newest" entry down.
+// Counts in the visible copy are lower bounds ("70+", "80+") so they stay true as they grow;
+// exact figures were read from each README and from nuget.org on 2026-12-02.
 export const projects: Project[] = [
-  // --- October and November 2026 ---
-  {
-    id: 'nami',
-    icon: LucideBug,
-    name: 'nami',
-    title: 'A debugging stack that agents operate',
-    description:
-      'Applications send standard OTLP; nami collects it, analyses it in DuckDB and answers an agent through six read-only MCP tools — what is silent, what fails, what is slow, what changed. A TypeScript/Bun MCP host over a C# / .NET 11 NativeAOT engine. In active development: the sign-in for the remote Claude connector is not built yet.',
-    meta: 'OTLP · MCP · DuckDB · NativeAOT',
-    url: 'https://github.com/ANcpLua/nami',
-    tint: '#14b8a6',
-    image: '/projects/nami.svg',
-  },
+  // --- Newest work ---
   {
     id: 'reftrace',
     icon: LucideSearchCode,
@@ -89,6 +79,18 @@ export const projects: Project[] = [
     url: 'https://github.com/ANcpLua/ancplua-fprog',
     tint: '#a855f7',
     image: '/projects/fprog.svg',
+  },
+  {
+    id: 'nami',
+    icon: LucideBug,
+    name: 'nami',
+    title: 'A debugging stack that agents operate',
+    description:
+      'Applications send standard OTLP; nami collects it, analyses it in DuckDB and answers an agent through six read-only MCP tools — what is silent, what fails, what is slow, what changed. A TypeScript/Bun MCP host over a C# / .NET 11 NativeAOT engine. Today it serves MCP clients such as Claude Code; the sign-in for the remote connector is still to come.',
+    meta: 'OTLP · MCP · DuckDB · NativeAOT',
+    url: 'https://github.com/ANcpLua/nami',
+    tint: '#14b8a6',
+    image: '/projects/nami.svg',
   },
   {
     id: 'vitals',
@@ -127,18 +129,6 @@ export const projects: Project[] = [
     image: '/projects/autoinstrumentation.svg',
   },
   {
-    id: 'qyl-at',
-    icon: LucideBookOpen,
-    name: 'qyl.at',
-    title: 'The documentation site for qyl',
-    description:
-      'The public documentation of qyl, an analytical engine for agents: a sixteen-chapter landing page rendered as static HTML, MDX docs and on-demand search. Astro 7, Tailwind CSS 4 and Pagefind on Cloudflare Workers. Effects load only when a scene scrolls into view and respect reduced-motion and data-saving preferences.',
-    meta: 'Astro · Tailwind · Cloudflare Workers',
-    url: 'https://github.com/ANcpLua/qyl.at',
-    tint: '#6366f1',
-    image: '/projects/qyl-at.svg',
-  },
-  {
     id: 'dotcov',
     icon: LucideGauge,
     name: 'DotCov',
@@ -154,10 +144,10 @@ export const projects: Project[] = [
     id: 'analyzers',
     icon: LucideShieldCheck,
     name: 'ANcpLua.Analyzers',
-    title: '85 Roslyn rules with code fixes',
+    title: '80+ Roslyn rules with code fixes',
     description:
-      'Diagnostics in eight domain bands (AL1000–AL1799): correctness, ASP.NET Core and Aspire hosting, async and threading, AOT and trim safety, Roslyn-author hygiene, package and version management. Version 3.0 is built against Roslyn 5.12 and needs the .NET 11 SDK.',
-    meta: 'Roslyn · 85 rules · v3.0',
+      'Diagnostics in eight domain bands: correctness, ASP.NET Core and Aspire hosting, async and threading, AOT and trim safety, Roslyn-author hygiene, package and version management. Built against Roslyn 5.12; needs the .NET 11 SDK.',
+    meta: 'Roslyn · 80+ rules · code fixes',
     url: 'https://github.com/ANcpLua/ANcpLua.Analyzers',
     tint: '#2b9348',
     image: '/projects/analyzers.svg',
@@ -173,6 +163,18 @@ export const projects: Project[] = [
     url: 'https://github.com/ANcpLua/ANcpLua.NET.Sdk',
     tint: '#512bd4',
     image: '/projects/sdk.svg',
+  },
+  {
+    id: 'qyl-at',
+    icon: LucideBookOpen,
+    name: 'qyl.at',
+    title: 'The documentation site for qyl',
+    description:
+      'The public documentation of qyl, an analytical engine for agents: a sixteen-chapter landing page rendered as static HTML, MDX docs and on-demand search. Astro 7, Tailwind CSS 4 and Pagefind on Cloudflare Workers. Effects load only when a scene scrolls into view and respect reduced-motion and data-saving preferences.',
+    meta: 'Astro · Tailwind · Cloudflare Workers',
+    url: 'https://github.com/ANcpLua/qyl.at',
+    tint: '#6366f1',
+    image: '/projects/qyl-at.svg',
   },
   {
     id: 'claude-skills',
@@ -213,40 +215,16 @@ export const projects: Project[] = [
 
   // --- Earlier work ---
   {
-    id: 'atelierbella',
-    icon: LucidePaintbrush,
-    name: 'atelierbella.art',
-    title: 'Design-forward artist portfolio',
+    id: 'tourplanner',
+    icon: LucideMap,
+    name: 'TourPlanner-Angular',
+    title: 'Full-stack TypeScript SPA on a .NET 10 API',
     description:
-      'A polished, design-led portfolio I built and shipped for an artist — calm typography, considered motion, and a distinctive look.',
-    meta: 'Live site · design-led frontend',
-    url: 'https://atelierbella.art/',
-    tint: '#e26d9a',
-    image: '/projects/atelierbella.jpg',
-  },
-  {
-    id: 'dicom-fhir',
-    icon: LucideScanLine,
-    name: 'dicom-fhir-viewer',
-    title: 'DICOM viewer with FHIR resources',
-    description:
-      'Upload DICOM scans, browse studies, and view medical images with window/level controls — plus auto-generated FHIR R4 resources. Hono + React + Orthanc.',
-    meta: 'Medical imaging · React · FHIR R4',
-    url: 'https://github.com/ANcpLua/dicom-fhir-viewer',
-    tint: '#22b8cf',
-    image: '/projects/dicom-fhir.jpg',
-  },
-  {
-    id: 'abstention-bench',
-    icon: LucideRadar,
-    name: 'clinical-abstention-bench',
-    title: 'Does a clinical AI follow the evidence?',
-    description:
-      'A 12-case synthetic benchmark for diagnosis, certainty, and urgency across full, ablated, and alternative-supported evidence, with reproducible .NET grading and exact model transcripts.',
-    meta: 'Clinical AI evaluation · evidence calibration · .NET',
-    url: 'https://ancplua.github.io/clinical-abstention-bench/',
-    tint: '#e63946',
-    image: '/projects/clinical-abstention-bench.png',
+      'A full tour-planning single-page app with an OpenAPI-typed client against a .NET 10 backend — 429 tests across NUnit and Vitest, fully Dockerised.',
+    meta: 'TypeScript SPA · .NET 10 · 429 tests',
+    url: 'https://github.com/ANcpLua/TourPlanner-Angular',
+    tint: '#dd0031',
+    image: '/projects/tourplanner.svg',
   },
   {
     id: 'errororx',
@@ -261,16 +239,16 @@ export const projects: Project[] = [
     image: '/projects/errororx.svg',
   },
   {
-    id: 'ghostty',
-    icon: LucidePalette,
-    name: 'ghostty-theme-catalog',
-    title: 'Interactive 463-theme browser',
+    id: 'paperless-rabbitmq',
+    icon: LucideRadioTower,
+    name: 'SWEN3.Paperless.RabbitMq',
+    title: 'Event-driven messaging pipeline',
     description:
-      'A keyboard-driven catalog of 463 Ghostty themes with fuzzy search and live config apply — shipped on GitHub Pages.',
-    meta: 'Interactive · fuzzy search · live apply',
-    url: 'https://github.com/ANcpLua/ghostty-theme-catalog',
-    tint: '#3a86ff',
-    image: '/projects/ghostty.jpg',
+      'Document-management ingestion and processing on typed RabbitMQ pub/sub consumers — a published package and a favourite playground for event-driven design.',
+    meta: 'RabbitMQ · pub/sub · published',
+    url: 'https://github.com/ANcpLua/SWEN3.Paperless.RabbitMq',
+    tint: '#ff6600',
+    image: '/projects/paperless-rabbitmq.svg',
   },
   {
     id: 'agents',
@@ -285,40 +263,64 @@ export const projects: Project[] = [
     image: '/projects/agents.svg',
   },
   {
-    id: 'tourplanner',
-    icon: LucideMap,
-    name: 'TourPlanner-Angular',
-    title: 'Full-stack TypeScript SPA on a .NET 10 API',
+    id: 'scalar-kiota',
+    icon: LucideBraces,
+    name: 'Scalar.Kiota.Extension',
+    title: 'Kiota SDKs inside a Scalar API reference',
     description:
-      'A full tour-planning single-page app with an OpenAPI-typed client against a .NET 10 backend — 429 tests across NUnit and Vitest, fully Dockerised.',
-    meta: 'TypeScript SPA · .NET 10 · 429 tests',
-    url: 'https://github.com/ANcpLua/TourPlanner-Angular',
-    tint: '#dd0031',
-    image: '/projects/tourplanner.svg',
+      'For ASP.NET Core minimal APIs: generates typed client SDKs with Kiota (TypeScript, C#, Python) and serves them inside a Scalar API reference — one call to add, one to map, Native AOT compatible.',
+    meta: 'OpenAPI · Kiota · Scalar · AOT',
+    url: 'https://github.com/ANcpLua/Scalar.Kiota.Extension',
+    tint: '#0ca678',
+    image: '/projects/scalar-kiota.svg',
   },
   {
-    id: 'paperless-rabbitmq',
-    icon: LucideRadioTower,
-    name: 'SWEN3.Paperless.RabbitMq',
-    title: 'Event-driven messaging pipeline',
+    id: 'atelierbella',
+    icon: LucidePaintbrush,
+    name: 'atelierbella.art',
+    title: 'Design-forward artist portfolio',
     description:
-      'Document-management ingestion and processing on typed RabbitMQ pub/sub consumers — a published package and a favourite playground for event-driven design.',
-    meta: 'RabbitMQ · pub/sub · published',
-    url: 'https://github.com/ANcpLua/SWEN3.Paperless.RabbitMq',
-    tint: '#ff6600',
-    image: '/projects/paperless-rabbitmq.svg',
+      'A polished, design-led portfolio I built and shipped for an artist — calm typography, considered motion, and a distinctive look.',
+    meta: 'Live site · design-led frontend',
+    url: 'https://atelierbella.art/',
+    tint: '#e26d9a',
+    image: '/projects/atelierbella.jpg',
   },
   {
-    id: 'mapster',
-    icon: LucideShuffle,
-    name: 'MapsterExtensions.Generator',
-    title: 'Typed mapping extensions, generated',
+    id: 'abstention-bench',
+    icon: LucideRadar,
+    name: 'clinical-abstention-bench',
+    title: 'Does a clinical AI follow the evidence?',
     description:
-      'A source generator that scans your Mapster [Generate] configs and emits one strongly-typed extension per mapping — turning user.Adapt<UserDto>() into user.ToUserDto().',
-    meta: 'Source generator · Mapster · C#',
-    url: 'https://github.com/ANcpLua/MapsterExtensions.Generator',
-    tint: '#f06595',
-    image: '/projects/mapster.svg',
+      'A 12-case synthetic benchmark for diagnosis, certainty, and urgency across full, ablated, and alternative-supported evidence, with reproducible .NET grading and exact model transcripts.',
+    meta: 'Clinical AI evaluation · evidence calibration · .NET',
+    url: 'https://ancplua.github.io/clinical-abstention-bench/',
+    tint: '#e63946',
+    image: '/projects/clinical-abstention-bench.png',
+  },
+  {
+    id: 'dicom-fhir',
+    icon: LucideScanLine,
+    name: 'dicom-fhir-viewer',
+    title: 'DICOM viewer with FHIR resources',
+    description:
+      'Upload DICOM scans, browse studies, and view medical images with window/level controls — plus auto-generated FHIR R4 resources. Hono + React + Orthanc.',
+    meta: 'Medical imaging · React · FHIR R4',
+    url: 'https://github.com/ANcpLua/dicom-fhir-viewer',
+    tint: '#22b8cf',
+    image: '/projects/dicom-fhir.jpg',
+  },
+  {
+    id: 'ghostty',
+    icon: LucidePalette,
+    name: 'ghostty-theme-catalog',
+    title: 'Interactive 463-theme browser',
+    description:
+      'A keyboard-driven catalog of 463 Ghostty themes with fuzzy search and live config apply — shipped on GitHub Pages.',
+    meta: 'Interactive · fuzzy search · live apply',
+    url: 'https://github.com/ANcpLua/ghostty-theme-catalog',
+    tint: '#3a86ff',
+    image: '/projects/ghostty.jpg',
   },
   {
     id: 'yt-transcript',
@@ -333,6 +335,18 @@ export const projects: Project[] = [
     image: '/projects/yt-transcript.png',
   },
   {
+    id: 'mapster',
+    icon: LucideShuffle,
+    name: 'MapsterExtensions.Generator',
+    title: 'Typed mapping extensions, generated',
+    description:
+      'A source generator that scans your Mapster [Generate] configs and emits one strongly-typed extension per mapping — turning user.Adapt<UserDto>() into user.ToUserDto().',
+    meta: 'Source generator · Mapster · C#',
+    url: 'https://github.com/ANcpLua/MapsterExtensions.Generator',
+    tint: '#f06595',
+    image: '/projects/mapster.svg',
+  },
+  {
     id: 'bitnet',
     icon: LucideCpu,
     name: 'ANcpLua.BitNet',
@@ -345,16 +359,16 @@ export const projects: Project[] = [
     image: '/projects/bitnet.svg',
   },
   {
-    id: 'scalar-kiota',
-    icon: LucideBraces,
-    name: 'Scalar.Kiota.Extension',
-    title: 'Kiota SDKs inside a Scalar API reference',
+    id: 'createpdf',
+    icon: LucideFileText,
+    name: 'CreatePdf.NET',
+    title: 'Fluent PDF creation for .NET',
     description:
-      'For ASP.NET Core minimal APIs: generates typed client SDKs with Kiota (TypeScript, C#, Python) and serves them inside a Scalar API reference — one call to add, one to map, Native AOT compatible.',
-    meta: 'OpenAPI · Kiota · Scalar · AOT',
-    url: 'https://github.com/ANcpLua/Scalar.Kiota.Extension',
-    tint: '#0ca678',
-    image: '/projects/scalar-kiota.svg',
+      'A small, fluent .NET library for building PDFs — chain AddText, AddPixelText (bitmap glyphs) and AddLine, then SaveAsync. Text and bitmap rendering with optional OCR; ships on NuGet and Docker Hub for .NET 8/9/10.',
+    meta: 'PDF · text + bitmap + OCR · NuGet',
+    url: 'https://github.com/ANcpLua/CreatePdf.NET',
+    tint: '#e8590c',
+    image: '/projects/createpdf.svg',
   },
   {
     id: 'claude-plugins',
@@ -367,18 +381,6 @@ export const projects: Project[] = [
     url: 'https://github.com/ANcpLua/ancplua-claude-plugins',
     tint: '#d97757',
     image: '/projects/claude-plugins.svg',
-  },
-  {
-    id: 'createpdf',
-    icon: LucideFileText,
-    name: 'CreatePdf.NET',
-    title: 'Fluent PDF creation for .NET',
-    description:
-      'A small, fluent .NET library for building PDFs — chain AddText, AddPixelText (bitmap glyphs) and AddLine, then SaveAsync. Text and bitmap rendering with optional OCR; ships on NuGet and Docker Hub for .NET 8/9/10.',
-    meta: 'PDF · text + bitmap + OCR · NuGet',
-    url: 'https://github.com/ANcpLua/CreatePdf.NET',
-    tint: '#e8590c',
-    image: '/projects/createpdf.svg',
   },
 ];
 
@@ -400,7 +402,7 @@ export const experienceEntries: ExperienceEntry[] = [
   },
   {
     company: 'ANcpLua .NET Ecosystem',
-    role: 'Open source · 74 packages, 890k+ downloads',
+    role: 'Open source · 70+ packages, 890k+ downloads',
     period: 'May 2024 – Present',
     slug: 'nuget',
   },
@@ -465,11 +467,10 @@ export const stackChips: StackChip[] = [
     iconUrl: simpleIconUrl('duckdb/111111'),
   },
   { label: 'Claude', slug: 'claude', bg: '#D97757', fg: '#ffffff' },
-  { label: 'Bun', slug: 'bun', bg: '#14151a', fg: '#fbf0df' },
-  { label: 'Astro', slug: 'astro', bg: '#BC52EE', fg: '#ffffff' },
-  { label: 'Swift', slug: 'swift', bg: '#F05138', fg: '#ffffff' },
+  { label: 'PostgreSQL', slug: 'postgresql', bg: '#336791', fg: '#ffffff' },
   { label: 'Docker', slug: 'docker', bg: '#2496ED', fg: '#ffffff' },
   { label: 'GitHub Actions', slug: 'githubactions', bg: '#2088FF', fg: '#ffffff' },
+  { label: 'GitHub', slug: 'github', bg: '#181717', fg: '#ffffff' },
   { label: 'NuGet', slug: 'nuget', bg: '#004880', fg: '#ffffff' },
 ];
 

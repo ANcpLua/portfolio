@@ -19,7 +19,7 @@ import { ProjectsComponent } from '../components/projects/projects.component';
           <p
             class="text-foreground/65 max-w-[33ch] text-[20px] leading-[1.4] tracking-tight sm:text-[22px]"
           >
-            What I built in October and November 2026 comes first. Earlier projects follow.
+            Newest work first. Earlier projects follow.
           </p>
         </div>
       </section>

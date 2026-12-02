@@ -50,15 +50,13 @@ import { ContactCardComponent } from '../components/contact/contact-card.compone
               <p>
                 Since 2024 my work is public. I maintain
                 <strong class="text-foreground font-semibold"
-                  >74 NuGet packages with 890,000+ downloads</strong
+                  >70+ NuGet packages with 890,000+ downloads</strong
                 >: an opinionated MSBuild SDK, Roslyn analyzers and source generators, and
-                OpenTelemetry tooling for .NET. In
-                <strong class="text-foreground font-semibold">October and November 2026</strong>
-                that meant nami, a debugging stack that agents operate over OTLP and MCP; RefTrace,
-                a CLI that answers questions about .NET code from evidence; analyzers for C# 15
-                unions; and four pull requests merged into
-                <strong class="text-foreground font-semibold">Fallout</strong>, the successor to
-                NUKE.
+                OpenTelemetry tooling for .NET. Lately that means RefTrace, a CLI that answers
+                questions about .NET code from evidence; analyzers for C# 15 unions; nami, a
+                debugging stack that agents operate over OTLP and MCP; and four pull requests merged
+                into <strong class="text-foreground font-semibold">Fallout</strong>, the successor
+                to NUKE.
               </p>
               <p>
                 I'm currently finishing an

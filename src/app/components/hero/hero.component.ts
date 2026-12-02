@@ -25,7 +25,7 @@ import { PortraitMorphComponent } from './portrait-morph.component';
 
             <p class="text-foreground/65 max-w-[36ch] text-[22px] leading-[1.4] tracking-tight">
               I build .NET backends, developer tooling and TypeScript frontends — plus an
-              open-source ecosystem of 74 packages with 890k+ downloads.
+              open-source ecosystem of 70+ packages with 890k+ downloads.
             </p>
 
             <app-cta-row label="View My Work" emphasis="strong" />
