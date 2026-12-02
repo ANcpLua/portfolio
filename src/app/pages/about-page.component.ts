@@ -43,26 +43,29 @@ import { ContactCardComponent } from '../components/contact/contact-card.compone
                 <strong class="text-foreground font-semibold">full-stack software engineer</strong>
                 in Vienna working primarily in
                 <strong class="text-foreground font-semibold">C# / .NET</strong> with
-                <strong class="text-foreground font-semibold">React</strong> on the
-                frontend. At RUBICON IT (2023–2025, dual study) I shipped production apps across
-                ASP.NET Core, Blazor, Vue 3, and WPF in an agile team, alongside a Computer Science
-                degree.
+                <strong class="text-foreground font-semibold">TypeScript</strong> on the frontend.
+                At RUBICON IT (2023–2025, dual study) I shipped production apps across ASP.NET Core,
+                Blazor, Vue 3, and WPF in an agile team, alongside a Computer Science degree.
               </p>
               <p>
-                Outside of work I maintain a substantial open-source ecosystem —
+                Since 2024 my work is public. I maintain
                 <strong class="text-foreground font-semibold"
-                  >48 NuGet packages with 340,000+ downloads</strong
-                >: Roslyn analyzers and source generators, an opinionated MSBuild SDK, and a
-                C#-native LLM agent framework on the Microsoft Agent Framework. I also contribute
-                upstream to
-                <strong class="text-foreground font-semibold">Microsoft's dotnet/aspnetcore</strong>
-                and the OpenTelemetry project.
+                  >74 NuGet packages with 890,000+ downloads</strong
+                >: an opinionated MSBuild SDK, Roslyn analyzers and source generators, and
+                OpenTelemetry tooling for .NET. In
+                <strong class="text-foreground font-semibold">October and November 2026</strong>
+                that meant nami, a debugging stack that agents operate over OTLP and MCP; RefTrace,
+                a CLI that answers questions about .NET code from evidence; analyzers for C# 15
+                unions; and four pull requests merged into
+                <strong class="text-foreground font-semibold">Fallout</strong>, the successor to
+                NUKE.
               </p>
               <p>
                 I'm currently finishing an
                 <strong class="text-foreground font-semibold">M.Sc. in Software Engineering</strong>
-                (GPA 1.0), represent my study program, and lecture C# on the side. My playbook is
-                Larry Wall's three virtues —
+                (GPA 1.0), represent my study program, and lecture C# on the side. I build with
+                <strong class="text-foreground font-semibold">Claude</strong> every day and publish
+                the skills and plugins I use. My playbook is Larry Wall's three virtues —
                 <strong class="text-foreground font-semibold">laziness</strong>,
                 <strong class="text-foreground font-semibold">impatience</strong>, and
                 <strong class="text-foreground font-semibold">hubris</strong>: automate the toil,

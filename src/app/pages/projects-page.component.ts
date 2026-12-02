@@ -19,7 +19,7 @@ import { ProjectsComponent } from '../components/projects/projects.component';
           <p
             class="text-foreground/65 max-w-[33ch] text-[20px] leading-[1.4] tracking-tight sm:text-[22px]"
           >
-            Experiments, collaborations, and projects I'm especially proud to have shipped.
+            What I built in October and November 2026 comes first. Earlier projects follow.
           </p>
         </div>
       </section>
