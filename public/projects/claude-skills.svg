@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="claude-skills — one plugin with eleven Claude skills">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="claude-skills — one plugin with the Claude skills in daily use">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0a0814"/><stop offset="1" stop-color="#07070c"/>
@@ -29,7 +29,7 @@
   <text x="244" y="146" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="30" fill="#aeb4c0">plugins/ancplua</text>
   <g transform="translate(985,114)">
     <rect width="175" height="46" rx="23" fill="#d97757" fill-opacity="0.18" stroke="#e4a089" stroke-opacity="0.6"/>
-    <text x="87.5" y="31" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="24" fill="#f1cbbf">11 skills</text>
+    <text x="87.5" y="31" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="24" fill="#f1cbbf">skills</text>
   </g>
   <g transform="translate(140,214)">
     <rect width="320" height="58" rx="14" fill="#d97757" fill-opacity="0.12" stroke="#e4a089" stroke-opacity="0.45"/>

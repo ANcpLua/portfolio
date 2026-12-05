@@ -1,6 +1,5 @@
 import {
   LucideActivity,
-  LucideBookOpen,
   LucideBot,
   LucideBraces,
   LucideBug,
@@ -165,25 +164,13 @@ export const projects: Project[] = [
     image: '/projects/sdk.svg',
   },
   {
-    id: 'qyl-at',
-    icon: LucideBookOpen,
-    name: 'qyl.at',
-    title: 'The documentation site for qyl',
-    description:
-      'The public documentation of qyl, an analytical engine for agents: a sixteen-chapter landing page rendered as static HTML, MDX docs and on-demand search. Astro 7, Tailwind CSS 4 and Pagefind on Cloudflare Workers. Effects load only when a scene scrolls into view and respect reduced-motion and data-saving preferences.',
-    meta: 'Astro · Tailwind · Cloudflare Workers',
-    url: 'https://github.com/ANcpLua/qyl.at',
-    tint: '#6366f1',
-    image: '/projects/qyl-at.svg',
-  },
-  {
     id: 'claude-skills',
     icon: LucideSparkles,
     name: 'claude-skills',
     title: 'The Claude skills I work with, published',
     description:
-      'One plugin, eleven skills: C# 15 and union types, MSTest on Microsoft.Testing.Platform, reading the API a NuGet package really has with RefTrace, writing agent instructions and documents, and handing work between Claude sessions. A pull request that raises the version is the only way a change ships.',
-    meta: 'Claude Code · 11 skills · plugin marketplace',
+      'One plugin with the skills I use every day: C# 15 and union types, MSTest on Microsoft.Testing.Platform, reading the API a NuGet package really has with RefTrace, writing agent instructions and documents, and handing work between Claude sessions. A pull request that raises the version is the only way a change ships.',
+    meta: 'Claude Code · skills · plugin marketplace',
     url: 'https://github.com/ANcpLua/claude-skills',
     tint: '#d97757',
     image: '/projects/claude-skills.svg',
