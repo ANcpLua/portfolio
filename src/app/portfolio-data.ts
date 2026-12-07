@@ -207,8 +207,8 @@ export const projects: Project[] = [
     name: 'TourPlanner-Angular',
     title: 'Full-stack TypeScript SPA on a .NET 10 API',
     description:
-      'A full tour-planning single-page app with an OpenAPI-typed client against a .NET 10 backend — 433 tests across NUnit and Vitest.',
-    meta: 'TypeScript SPA · .NET 10 · 433 tests',
+      'A full tour-planning single-page app with an OpenAPI-typed client against a .NET 10 backend — 450+ tests across NUnit and Vitest.',
+    meta: 'TypeScript SPA · .NET 10 · 450+ tests',
     url: 'https://github.com/ANcpLua/TourPlanner-Angular',
     tint: '#dd0031',
     image: '/projects/tourplanner.svg',
