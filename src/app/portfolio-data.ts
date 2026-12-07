@@ -143,10 +143,10 @@ export const projects: Project[] = [
     id: 'analyzers',
     icon: LucideShieldCheck,
     name: 'ANcpLua.Analyzers',
-    title: '80+ Roslyn rules with code fixes',
+    title: '80+ Roslyn rules, 36 with code fixes',
     description:
       'Diagnostics in eight domain bands: correctness, ASP.NET Core and Aspire hosting, async and threading, AOT and trim safety, Roslyn-author hygiene, package and version management. Built against Roslyn 5.12; needs the .NET 11 SDK.',
-    meta: 'Roslyn · 80+ rules · code fixes',
+    meta: 'Roslyn · 80+ rules · 36 code fixes',
     url: 'https://github.com/ANcpLua/ANcpLua.Analyzers',
     tint: '#2b9348',
     image: '/projects/analyzers.svg',
@@ -207,8 +207,8 @@ export const projects: Project[] = [
     name: 'TourPlanner-Angular',
     title: 'Full-stack TypeScript SPA on a .NET 10 API',
     description:
-      'A full tour-planning single-page app with an OpenAPI-typed client against a .NET 10 backend — 429 tests across NUnit and Vitest, fully Dockerised.',
-    meta: 'TypeScript SPA · .NET 10 · 429 tests',
+      'A full tour-planning single-page app with an OpenAPI-typed client against a .NET 10 backend — 433 tests across NUnit and Vitest.',
+    meta: 'TypeScript SPA · .NET 10 · 433 tests',
     url: 'https://github.com/ANcpLua/TourPlanner-Angular',
     tint: '#dd0031',
     image: '/projects/tourplanner.svg',
