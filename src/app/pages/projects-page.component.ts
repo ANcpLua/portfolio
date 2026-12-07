@@ -2,10 +2,11 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
 
 import { ContactCardComponent } from '../components/contact/contact-card.component';
 import { ProjectsComponent } from '../components/projects/projects.component';
+import { UpstreamContributionsComponent } from '../components/projects/upstream-contributions.component';
 
 @Component({
   selector: 'app-projects-page',
-  imports: [ContactCardComponent, ProjectsComponent],
+  imports: [ContactCardComponent, ProjectsComponent, UpstreamContributionsComponent],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <main id="main-content" tabindex="-1" class="flex flex-1 flex-col">
@@ -24,6 +25,7 @@ import { ProjectsComponent } from '../components/projects/projects.component';
         </div>
       </section>
       <app-projects />
+      <app-upstream-contributions />
       <app-contact-card />
       <div class="h-12 sm:h-16"></div>
     </main>

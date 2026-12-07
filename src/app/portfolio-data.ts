@@ -371,6 +371,95 @@ export const projects: Project[] = [
   },
 ];
 
+export type UpstreamContribution = {
+  id: string;
+  org: string;
+  repo: string;
+  number: number;
+  url: string;
+  title: string;
+  constraint: string;
+  impact: string;
+  tags: readonly string[];
+};
+
+// Selected merged pull requests outside github.com/ANcpLua, ordered by technical signal.
+// Verified against GitHub on 2026-12-07.
+export const upstreamContributions: UpstreamContribution[] = [
+  {
+    id: 'maf-7362',
+    org: 'microsoft',
+    repo: 'agent-framework',
+    number: 7362,
+    url: 'https://github.com/microsoft/agent-framework/pull/7362',
+    title: 'Anthropic-backed live tests for OpenAI Responses hosting helpers',
+    constraint: 'Multi-provider parity',
+    impact:
+      'Verified the app-owned OpenAIResponses and AgentSessionStore hosting helpers end to end against a second provider by adding AnthropicResponsesHostingLiveTests.',
+    tags: ['.NET', 'Agent Framework', 'Anthropic', 'Integration tests'],
+  },
+  {
+    id: 'otel-genai-383',
+    org: 'open-telemetry',
+    repo: 'semantic-conventions-genai',
+    number: 383,
+    url: 'https://github.com/open-telemetry/semantic-conventions-genai/pull/383',
+    title: 'Sync stale core semconv version references with versions.env',
+    constraint: 'Single-source versioning',
+    impact:
+      'Brought model/manifest.yaml schema URLs and repo references back in sync with the Renovate-pinned core semantic-conventions version in versions.env.',
+    tags: ['OpenTelemetry', 'GenAI semconv', 'Weaver'],
+  },
+  {
+    id: 'arcade-skills-43',
+    org: 'dotnet',
+    repo: 'arcade-skills',
+    number: 43,
+    url: 'https://github.com/dotnet/arcade-skills/pull/43',
+    title: 'Stop assigning to read-only automatic variables ($HOME, $Matches)',
+    constraint: 'PowerShell strict runtime',
+    impact:
+      'Fixed a runtime crash in Get-CIStatus.ps1 fallback temp-directory logic that assigned to PowerShell’s read-only $HOME variable and stopped overwriting automatic $Matches.',
+    tags: ['PowerShell', '.NET CI', 'dnceng'],
+  },
+  {
+    id: 'arcade-skills-42',
+    org: 'dotnet',
+    repo: 'arcade-skills',
+    number: 42,
+    url: 'https://github.com/dotnet/arcade-skills/pull/42',
+    title: 'Prefix agents path with ./ in dotnet-dnceng plugin.json',
+    constraint: 'CLI schema validation',
+    impact:
+      'Unblocked dotnet-dnceng plugin installation in Claude Code CLI (>= 2.1.x) by adding the required relative ./ prefix to the agents manifest path.',
+    tags: ['Claude Code', 'Plugin manifest', 'dnceng'],
+  },
+  {
+    id: 'fallout-694',
+    org: 'Fallout-build',
+    repo: 'Fallout',
+    number: 694,
+    url: 'https://github.com/Fallout-build/Fallout/pull/694',
+    title: 'Rewrite central package versions and version properties in .props files',
+    constraint: 'MSBuild CPM compatibility',
+    impact:
+      'Extended fallout-migrate to rewrite Directory.Packages.props and *.props across PackageReference, PackageVersion, and PackageDownload items while resolving cross-file version variables.',
+    tags: ['MSBuild', 'CPM', 'Build tooling'],
+  },
+  {
+    id: 'maf-doctor-147',
+    org: 'joslat',
+    repo: 'maf-doctor',
+    number: 147,
+    url: 'https://github.com/joslat/maf-doctor/pull/147',
+    title: 'Stop config-reload file watcher from ballooning memory in MCP mode',
+    constraint: 'macOS FSEvents & MCP cwd',
+    impact:
+      'Switched the stdio MCP server path to Host.CreateEmptyApplicationBuilder so default reload-on-change watchers stop recursively scanning $HOME under macOS FSEvents.',
+    tags: ['.NET', 'MCP', 'macOS FSEvents'],
+  },
+];
+
 export type ExperienceEntry = {
   company: string;
   role: string;
